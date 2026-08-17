@@ -1,0 +1,42 @@
+{
+  "name": "vima-clt",
+  "version": "1.0.5",
+  "description": "VIMA CLI - project scaffolding tool",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/main.js",
+  "bin": {
+    "vima": "dist/main.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PuneethV333/vima-clt.git"
+  },
+  "keywords": [],
+  "author": "Puneeth V",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PuneethV333/vima-clt/issues"
+  },
+  "homepage": "https://github.com/PuneethV333/vima-clt#readme",
+  "files": ["dist", "tools", "libs"],
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "@types/node": "^22.0.0"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.7.0",
+    "boxen": "^8.0.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^15.0.0",
+    "ora": "^9.4.1",
+    "picocolors": "^1.1.1"
+  }
+}
